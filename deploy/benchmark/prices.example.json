@@ -1,0 +1,9 @@
+{
+  "date": "FILL IN: the day the prices were read",
+  "source": "FILL IN: each vendor's price page",
+  "voters": {
+    "anthropic": {"input": 0, "output": 0},
+    "openai": {"input": 0, "output": 0},
+    "mistral": {"input": 0, "output": 0}
+  }
+}

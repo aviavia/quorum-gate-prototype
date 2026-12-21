@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-20",
+  "source": "Anthropic price table (claude-haiku-5-5, prompts up to 100K); https://developers.openai.com/api/docs/pricing Standard (gpt-6-luna); https://docs.mistral.ai/inference/pricing Standard (Mistral Small 4)",
+  "voters": {
+    "anthropic": {"input": 0.10, "output": 0.50},
+    "openai": {"input": 0.10, "output": 0.50},
+    "mistral": {"input": 0.15, "output": 0.60}
+  }
+}

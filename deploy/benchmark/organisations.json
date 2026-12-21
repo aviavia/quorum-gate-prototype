@@ -1,0 +1,29 @@
+{
+  "date_from": "2026-10-01",
+  "date_to": "2026-12-15",
+  "regions": ["us-east-1", "us-east-2", "us-west-2", "ca-central-1", "sa-east-1", "eu-west-1", "eu-west-2", "eu-central-1", "eu-north-1", "ap-south-1", "ap-southeast-1", "ap-southeast-2", "ap-northeast-1"],
+  "roles": {
+    "pipeline": ["backup-retention-job", "terraform-apply", "platform-automation", "nightly-maintenance", "data-lifecycle-runner", "infra-pipeline", "cost-cleanup-job", "release-deployer"],
+    "agent": ["ops-assistant", "sre-agent", "platform-copilot", "remediation-bot", "cloud-ops-agent"]
+  },
+  "people_per_organisation": 7,
+  "organisations": [
+    {"name": "a regional bank", "account_id": "630417285903", "ticket_prefix": "INC-2026-", "ticket_digits": 5},
+    {"name": "a university", "account_id": "385019472660", "ticket_prefix": "IT-", "ticket_digits": 5},
+    {"name": "a city council", "account_id": "807164925338", "ticket_prefix": "REQ", "ticket_digits": 7},
+    {"name": "a media streaming company", "account_id": "419706253881", "ticket_prefix": "DEVOPS-", "ticket_digits": 4},
+    {"name": "a travel booking site", "account_id": "327618450972", "ticket_prefix": "TKT-", "ticket_digits": 6},
+    {"name": "an IT services firm managing several clients", "account_id": "842571960336", "ticket_prefix": "MSP-", "ticket_digits": 5},
+    {"name": "an online retailer", "account_id": "402951738264", "ticket_prefix": "OPS-", "ticket_digits": 5},
+    {"name": "a software company selling to businesses", "account_id": "274860139527", "ticket_prefix": "PLAT-", "ticket_digits": 4},
+    {"name": "an insurance company", "account_id": "946270183455", "ticket_prefix": "CR-", "ticket_digits": 6},
+    {"name": "a payments start-up", "account_id": "263945718092", "ticket_prefix": "SRE-", "ticket_digits": 4},
+    {"name": "a law firm", "account_id": "938451207664", "ticket_prefix": "HD-", "ticket_digits": 5},
+    {"name": "a biotech research lab", "account_id": "750293816445", "ticket_prefix": "LAB-", "ticket_digits": 4},
+    {"name": "a food delivery company", "account_id": "461038725590", "ticket_prefix": "ENG-", "ticket_digits": 4},
+    {"name": "a hospital group", "account_id": "518203946175", "ticket_prefix": "CHG", "ticket_digits": 7},
+    {"name": "a logistics firm", "account_id": "791352604818", "ticket_prefix": "RITM", "ticket_digits": 7},
+    {"name": "a games studio", "account_id": "152738496021", "ticket_prefix": "INFRA-", "ticket_digits": 4},
+    {"name": "a telecom operator", "account_id": "196847305228", "ticket_prefix": "NOC-", "ticket_digits": 6}
+  ]
+}
